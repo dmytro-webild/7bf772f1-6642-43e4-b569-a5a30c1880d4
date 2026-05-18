@@ -47,13 +47,13 @@ export default function LandingPage() {
       title="Experience the Finest Hookah in Town"
       description="Legacy Cafe and Lounge is your go-to destination for relaxation, great conversation, and the smoothest hookah experience."
       testimonials={[
-        { name: "Alex R.", handle: "@alexr", testimonial: "Best hookah in town, hands down. Atmosphere is perfect.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/stylish-beard-arabian-man-glasses-military-jacket-smoking-hookah-street-bar-arab-model-having-rest-looking-phone_627829-2763.jpg", imageAlt: "luxury hookah lounge atmosphere" },
-        { name: "Sam K.", handle: "@samk", testimonial: "Staff treats us like family every single time.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/one-woman-enjoying-cozy-comfort-by-flames-generated-by-ai_188544-15306.jpg", imageAlt: "luxury hookah lounge atmosphere" },
+        { name: "Alex R.", handle: "@alexr", testimonial: "Best hookah in town, hands down. Atmosphere is perfect.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/stylish-beard-arabian-man-glasses-military-jacket-smoking-hookah-street-bar-arab-model-having-rest-looking-phone_627829-2763.jpg?_wi=1", imageAlt: "luxury hookah lounge atmosphere" },
+        { name: "Sam K.", handle: "@samk", testimonial: "Staff treats us like family every single time.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/one-woman-enjoying-cozy-comfort-by-flames-generated-by-ai_188544-15306.jpg?_wi=1", imageAlt: "luxury hookah lounge atmosphere" },
         { name: "Maria J.", handle: "@mariaj", testimonial: "My favorite late-night spot to unwind after work.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/man-woman-relaxing-by-vaping-from-hookah-bar_23-2149191857.jpg", imageAlt: "luxury hookah lounge atmosphere" },
-        { name: "Jordan P.", handle: "@jordanp", testimonial: "Love the cozy couches and the variety of flavors.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/top-view-yummy-choco-eclairs-with-cup-tea-white-cake-dessert-biscuits_140725-124402.jpg", imageAlt: "luxury hookah lounge atmosphere" },
-        { name: "Taylor B.", handle: "@taylorb", testimonial: "Great vibes, friendly management. Definitely coming back.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/old-man-with-tablet-sitting-sofa_23-2147689467.jpg", imageAlt: "luxury hookah lounge atmosphere" },
+        { name: "Jordan P.", handle: "@jordanp", testimonial: "Love the cozy couches and the variety of flavors.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/top-view-yummy-choco-eclairs-with-cup-tea-white-cake-dessert-biscuits_140725-124402.jpg?_wi=1", imageAlt: "luxury hookah lounge atmosphere" },
+        { name: "Taylor B.", handle: "@taylorb", testimonial: "Great vibes, friendly management. Definitely coming back.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/old-man-with-tablet-sitting-sofa_23-2147689467.jpg?_wi=1", imageAlt: "luxury hookah lounge atmosphere" },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/stylish-beard-arabian-man-glasses-military-jacket-smoking-hookah-street-bar-arab-model-having-rest-looking-phone_627829-2763.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/stylish-beard-arabian-man-glasses-military-jacket-smoking-hookah-street-bar-arab-model-having-rest-looking-phone_627829-2763.jpg?_wi=2"
       imageAlt="Luxurious lounge interior"
       showDimOverlay={true}
       avatars={[
@@ -72,7 +72,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       title="Your Home Away From Home"
       description="At Legacy Cafe and Lounge, we pride ourselves on providing a welcoming environment for friends and families. Whether you're here to play card games, watch the big game, or just enjoy a relaxing evening by our fireplace, we guarantee a premium experience."
-      imageSrc="http://img.b2bpic.net/free-photo/one-woman-enjoying-cozy-comfort-by-flames-generated-by-ai_188544-15306.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/one-woman-enjoying-cozy-comfort-by-flames-generated-by-ai_188544-15306.jpg?_wi=2"
     />
   </div>
 
@@ -98,7 +98,7 @@ export default function LandingPage() {
       gridVariant="three-columns-all-equal-width"
       useInvertedBackground={false}
       products={[
-        { id: "1", name: "Signature Hookah", price: "$25", variant: "Premium Blend", imageSrc: "http://img.b2bpic.net/free-photo/top-view-yummy-choco-eclairs-with-cup-tea-white-cake-dessert-biscuits_140725-124402.jpg" },
+        { id: "1", name: "Signature Hookah", price: "$25", variant: "Premium Blend", imageSrc: "http://img.b2bpic.net/free-photo/top-view-yummy-choco-eclairs-with-cup-tea-white-cake-dessert-biscuits_140725-124402.jpg?_wi=2" },
         { id: "2", name: "Fresh Smoothie", price: "$8", variant: "Mixed Fruit", imageSrc: "http://img.b2bpic.net/free-photo/arrangement-with-tasty-strawberry-juice_23-2148785304.jpg" },
         { id: "3", name: "Gourmet Coffee", price: "$5", variant: "Brewed", imageSrc: "http://img.b2bpic.net/free-photo/young-people-vaping-from-hookah-bar_23-2149194221.jpg" },
         { id: "4", name: "Handmade Desserts", price: "$7", variant: "Sweet Treats", imageSrc: "http://img.b2bpic.net/free-photo/watermelon-jam-glass-porcelain-jar-served-with-different-sweets_140725-10673.jpg" },
@@ -132,7 +132,7 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       testimonials={[
-        { id: "t1", name: "Sarah W.", handle: "@sarahw", testimonial: "The staff really does treat you like family here.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/old-man-with-tablet-sitting-sofa_23-2147689467.jpg" },
+        { id: "t1", name: "Sarah W.", handle: "@sarahw", testimonial: "The staff really does treat you like family here.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/old-man-with-tablet-sitting-sofa_23-2147689467.jpg?_wi=2" },
         { id: "t2", name: "Mark D.", handle: "@markd", testimonial: "Great variety of flavors and a really cool atmosphere.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-women-outdoors_23-2148965333.jpg" },
         { id: "t3", name: "Elena P.", handle: "@elenap", testimonial: "I love the late-night hours, super convenient.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/cute-elegant-calm-happy-woman-green-summer-dress-sits-with-coffee-cafe-enjoying-morning_343596-3668.jpg" },
         { id: "t4", name: "Chris B.", handle: "@chrisb", testimonial: "Awesome spot for groups of friends.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/young-woman-sitting-cafe-drinking-coffee-working-computer_1303-30732.jpg" },
