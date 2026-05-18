@@ -67,7 +67,7 @@ export default function LandingPage() {
           handle: "@alexr",
           testimonial: "Best hookah in town, hands down. Atmosphere is perfect.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/stylish-beard-arabian-man-glasses-military-jacket-smoking-hookah-street-bar-arab-model-having-rest-looking-phone_627829-2763.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/stylish-beard-arabian-man-glasses-military-jacket-smoking-hookah-street-bar-arab-model-having-rest-looking-phone_627829-2763.jpg?_wi=1",
           imageAlt: "luxury hookah lounge atmosphere",
         },
         {
@@ -75,7 +75,7 @@ export default function LandingPage() {
           handle: "@samk",
           testimonial: "Staff treats us like family every single time.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/one-woman-enjoying-cozy-comfort-by-flames-generated-by-ai_188544-15306.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/one-woman-enjoying-cozy-comfort-by-flames-generated-by-ai_188544-15306.jpg?_wi=1",
           imageAlt: "luxury hookah lounge atmosphere",
         },
         {
@@ -91,7 +91,7 @@ export default function LandingPage() {
           handle: "@jordanp",
           testimonial: "Love the cozy couches and the variety of flavors.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/top-view-yummy-choco-eclairs-with-cup-tea-white-cake-dessert-biscuits_140725-124402.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/top-view-yummy-choco-eclairs-with-cup-tea-white-cake-dessert-biscuits_140725-124402.jpg?_wi=1",
           imageAlt: "luxury hookah lounge atmosphere",
         },
         {
@@ -99,11 +99,11 @@ export default function LandingPage() {
           handle: "@taylorb",
           testimonial: "Great vibes, friendly management. Definitely coming back.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/old-man-with-tablet-sitting-sofa_23-2147689467.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/old-man-with-tablet-sitting-sofa_23-2147689467.jpg?_wi=1",
           imageAlt: "luxury hookah lounge atmosphere",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/stylish-beard-arabian-man-glasses-military-jacket-smoking-hookah-street-bar-arab-model-having-rest-looking-phone_627829-2763.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/stylish-beard-arabian-man-glasses-military-jacket-smoking-hookah-street-bar-arab-model-having-rest-looking-phone_627829-2763.jpg?_wi=2"
       imageAlt="Luxurious lounge interior"
       showDimOverlay={true}
       avatars={[
@@ -137,7 +137,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       title="Your Home Away From Home"
       description="At Legacy Cafe and Lounge, we pride ourselves on providing a welcoming environment for friends and families. Whether you're here to play card games, watch the big game, or just enjoy a relaxing evening by our fireplace, we guarantee a premium experience."
-      imageSrc="http://img.b2bpic.net/free-photo/one-woman-enjoying-cozy-comfort-by-flames-generated-by-ai_188544-15306.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/one-woman-enjoying-cozy-comfort-by-flames-generated-by-ai_188544-15306.jpg?_wi=2"
     />
   </div>
 
@@ -188,7 +188,7 @@ export default function LandingPage() {
           name: "Signature Hookah",
           price: "$25",
           variant: "Premium Blend",
-          imageSrc: "http://img.b2bpic.net/free-photo/top-view-yummy-choco-eclairs-with-cup-tea-white-cake-dessert-biscuits_140725-124402.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/top-view-yummy-choco-eclairs-with-cup-tea-white-cake-dessert-biscuits_140725-124402.jpg?_wi=2",
         },
         {
           id: "2",
@@ -277,7 +277,7 @@ export default function LandingPage() {
           handle: "@sarahw",
           testimonial: "The staff really does treat you like family here.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/old-man-with-tablet-sitting-sofa_23-2147689467.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/old-man-with-tablet-sitting-sofa_23-2147689467.jpg?_wi=2",
         },
         {
           id: "t2",
